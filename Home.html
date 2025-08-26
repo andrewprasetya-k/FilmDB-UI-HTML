@@ -1,0 +1,241 @@
+<!DOCTYPE html>
+<html>
+<head>
+	<title>Welcome to FilmPedia!</title>
+	<link rel="icon" type="image/icon type" href="logo film.png">
+<style type="text/css">
+body {
+	font-family: Verdana, Geneva, sans-serif;
+    margin-left: 0px;
+    margin-top: 0px;
+    margin-right: 0px;
+    margin-bottom: 0px;
+    background-color: #0a0a0a;
+}
+
+td {
+	margin: 2px;
+}
+
+h2 {
+  color: white;
+  margin: 10px;
+}
+
+.navbar {
+	padding: 20px;
+	background-color: #181818;
+}
+
+.navbar a {
+  font-size: 16px;
+  padding: 14px 16px;
+  text-decoration: none;
+  float: left;
+  color: white;
+  position: static;
+}
+
+.dropdown {
+	float: left;
+	overflow: hidden;
+}
+
+.dropdown .dropbtn {
+	border: none;
+	background-color: transparent;
+	font-size: 16px;
+	margin-right: 5px;
+}
+
+.dropdown-content {
+	display: none;
+	position: absolute;
+	box-shadow: 0px 8px 16px 2px rgba(0,0,0,0.2);
+  	z-index: 1;
+  	background-color: #181818;
+  	margin-right: 2px;
+}
+
+.dropdown-content a {
+	display: block;
+	text-align: center;
+	float: none;
+	padding: 17px;
+	margin: 0px;
+	z-index: 1;
+	color: white;
+}
+
+.dropdown:hover .dropdown-content {
+	display: block;
+}
+
+.navbar a:hover {
+  transition: 0.7s;
+  transform: scale(1.1);
+  background-color: #404040;
+  border-radius: 3px;
+}
+
+#Search {
+	padding: 15px;
+	width: 60%;
+	text-align: left;
+	border: none;
+	background-color: #3a3a3a;
+	border-radius: 3px;
+	margin-left: 5px;
+}
+
+
+.mySlides {display: none;}
+img {vertical-align: middle;}
+
+.slideshow-container {
+  max-width: 1000px;
+  position: relative;
+  margin: 10px;
+}
+
+.text {
+  color: white;
+  font-size: 16px;
+  padding-top: 20px;
+  padding-bottom: 20px;
+  position: absolute;
+  bottom: 0px;
+  width: 100%;
+  text-align: center;
+  background: linear-gradient(to bottom, transparent 20%, black 100%);
+  margin: 0px;
+}
+
+.dot {
+  height: 10px;
+  width: 45px;
+  background-color: #bbb;
+  display: inline-block;
+  transition: background-color 0.6s ease;
+}
+
+.active {
+  background-color: white;
+}
+
+.fade {
+  -webkit-animation-name: fade;
+  -webkit-animation-duration: 1.5s;
+  animation-name: fade;
+  animation-duration: 1.5s;
+}
+
+@-webkit-keyframes fade {
+  from {opacity: .4} 
+  to {opacity: 1}
+}
+
+@keyframes fade {
+  from {opacity: .4} 
+  to {opacity: 1}
+}
+
+@media only screen and (max-width: 300px) {
+  .text {font-size: 11px}
+}
+
+</style>
+</head>
+<body>
+<div class="navbar">
+	<a href="Home.html">HOME</a>
+	<a href="Recommended.html">RECOMMENDED</a>
+	<input type="text" placeholder="Find Your Films!" name="Search" id="Search">
+  <img src="Logo skul.png" style="width: 50px; width: 50px; margin-left: 40px;">
+<div class="dropdown">
+	<button class="dropbtn"><a href="Genre.html">GENRE</a></button>
+<div class="dropdown-content">
+	<a href="Adventure.html">ADVENTURE</a>
+	<a href="Animation.html">ANIMATION</a>
+	<a href="Comedy.html">COMEDY</a>
+	<a href="Education.html">EDUCATION</a>
+	<a href="Family.html">FAMILY</a>
+	<a href="Religion.html">RELIGION</a>
+</div>
+</div>
+</div>
+</div>
+<table>
+<tr>
+<td>
+<div class="slideshow-container">
+
+<div class="mySlides fade">
+  <a href="TNT.html"><img src="Headline 4.jpg" style="width:100%"></a>
+  <div class="text">Join Tintin on his hunt for the treasure chest!</div>
+</div>
+
+<div class="mySlides fade">
+  <a href="night.html"><img src="Headline 2.jpg" style="width: 100%"></a>
+  <div class="text">All things at the museum came alive!<br>Find out in the Night at The Museum!</div>
+</div>
+
+<div class="mySlides fade">
+  <a href="mars needs moms"><img src="Headline 3.jpg" style="width:100%"></a>
+  <div class="text">What would you do if your mom was kidnapped by aliens?</div>
+</div>
+
+<div class="mySlides fade">
+  <a href="Jojo Rabbit.html"><img src="Headline 1.jpg" style="width:100%"></a>
+  <div class="text">What happens when a Nazi boy found a Jewish girl at his attic?<br>Find out more in Jojo Rabbit!</div>
+</div>
+
+<div class="mySlides fade">
+  <a href="Hackshaw Ridge.html"><img src="Headline 5.jpg" style="width:100%"></a>
+  <div class="text">When a soldier refused to fire a weapon, can he still be called a soldier?<br>Watch Hacksaw Ridge to know more about Desmond Doss!</div>
+</div>
+
+<div class="mySlides fade">
+  <a href="alice.html"><img src="Headline 6.jpg" style="width:100%"></a>
+  <div class="text">Join Alice on her adventure in Alice in Wonderland!</div>
+</div>
+
+</div>
+<div style="text-align: left; padding-left: 10px; padding-top: 2px;">
+  <span class="dot"></span> 
+  <span class="dot"></span> 
+  <span class="dot"></span>
+  <span class="dot"></span>
+  <span class="dot"></span> 
+  <span class="dot"></span>
+</div>
+</td>
+<td>
+	<iframe src="list-film.html" style="border: none; width: 550px; height: 430px; margin-bottom: 20px;"></iframe>
+</td>
+</tr>
+</table>
+<script>
+var slideIndex = 0;
+showSlides();
+
+function showSlides() {
+  var i;
+  var slides = document.getElementsByClassName("mySlides");
+  var dots = document.getElementsByClassName("dot");
+  for (i = 0; i < slides.length; i++) {
+    slides[i].style.display = "none";  
+  }
+  slideIndex++;
+  if (slideIndex > slides.length) {slideIndex = 1}    
+  for (i = 0; i < dots.length; i++) {
+    dots[i].className = dots[i].className.replace(" active", "");
+  }
+  slides[slideIndex-1].style.display = "block";  
+  dots[slideIndex-1].className += " active";
+  setTimeout(showSlides, 3000); // Change image every 2 seconds
+}
+</script>
+
+</body>
+</html>
